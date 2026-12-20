@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --bg: #f8fafc;
   --surface: #ffffff;
   --text: #0f172a;
@@ -28,7 +29,7 @@ body {
 .navbar {
   position: sticky;
   top: 0;
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
   z-index: 20;
@@ -59,10 +60,16 @@ body {
   flex: 1;
   max-width: 420px;
   padding: 0.6rem 1rem;
+  background: var(--surface);
+  color: var(--text);
   border: 1px solid var(--border);
   border-radius: 999px;
   font-size: 0.95rem;
   outline: none;
+}
+
+.search-input::placeholder {
+  color: var(--muted);
 }
 
 .search-input:focus {
@@ -71,7 +78,7 @@ body {
 
 .cart-btn {
   background: var(--text);
-  color: white;
+  color: #ffffff;
   border: none;
   padding: 0.55rem 1.1rem;
   border-radius: 999px;
@@ -84,7 +91,7 @@ body {
 
 .badge {
   background: var(--primary);
-  color: white;
+  color: #ffffff;
   font-size: 0.75rem;
   padding: 0.15rem 0.5rem;
   border-radius: 999px;
@@ -98,6 +105,10 @@ body {
 
 .hero {
   margin-bottom: 1.5rem;
+}
+
+.hero h1 {
+  color: var(--primary);
 }
 
 .hero p {
@@ -116,6 +127,7 @@ body {
   border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--surface);
+  color: var(--text);
   cursor: pointer;
   font-weight: 500;
   transition: all 0.15s ease;
@@ -124,7 +136,7 @@ body {
 .category-chip.active,
 .category-chip:hover {
   background: var(--primary);
-  color: white;
+  color: #ffffff;
   border-color: var(--primary);
 }
 
@@ -168,6 +180,7 @@ body {
   top: 0.75rem;
   left: 0.75rem;
   background: rgba(255, 255, 255, 0.92);
+  color: var(--text);
   font-size: 0.75rem;
   font-weight: 600;
   padding: 0.25rem 0.6rem;
@@ -190,6 +203,7 @@ body {
 
 .card-header h3 {
   font-size: 1rem;
+  color: var(--text);
 }
 
 .rating {
@@ -215,11 +229,12 @@ body {
 .price {
   font-size: 1.15rem;
   font-weight: 700;
+  color: var(--text);
 }
 
 .btn-primary {
   background: var(--primary);
-  color: white;
+  color: #ffffff;
   border: none;
   padding: 0.55rem 1rem;
   border-radius: 8px;
@@ -233,6 +248,7 @@ body {
 
 .btn-outline {
   background: transparent;
+  color: var(--text);
   border: 1px solid var(--border);
   padding: 0.55rem 1rem;
   border-radius: 8px;
@@ -268,6 +284,7 @@ body {
   width: 100%;
   max-width: 390px;
   background: var(--surface);
+  color: var(--text);
   height: 100%;
   display: flex;
   flex-direction: column;
@@ -293,6 +310,7 @@ body {
 .close-btn {
   background: none;
   border: none;
+  color: var(--text);
   font-size: 1.25rem;
   cursor: pointer;
 }
@@ -345,6 +363,7 @@ body {
   height: 26px;
   border: 1px solid var(--border);
   background: var(--bg);
+  color: var(--text);
   border-radius: 6px;
   cursor: pointer;
 }
@@ -353,7 +372,7 @@ body {
   width: auto !important;
   padding: 0 0.5rem;
   margin-left: auto;
-  color: #dc2626;
+  color: #dc2626 !important;
   background: none !important;
   border: none !important;
   font-size: 0.8rem;
